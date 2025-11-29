@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Organ Donation Awareness</title>
+
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+    }
+
+    body{
+        background: linear-gradient(to bottom, #d4fc79, #96e6a1);
+        color: #333;
+    }
+
+    /* Header */
+    header{
+        background: #0b7a44;
+        padding: 20px;
+        text-align: center;
+        color: white;
+        font-size: 28px;
+        font-weight: bold;
+        letter-spacing: 1px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    /* Hero Section */
+    .hero{
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .hero img{
+        width: 260px;
+        animation: float 2s infinite alternate;
+    }
+
+    @keyframes float{
+        0%{ transform: translateY(0); }
+        100%{ transform: translateY(15px); }
+    }
+
+    .hero h2{
+        font-size: 40px;
+        color: #0b6638;
+        margin-top: 20px;
+    }
+
+    .hero p{
+        font-size: 18px;
+        margin-top: 10px;
+        color: #333;
+    }
+
+    .btn{
+        margin-top: 20px;
+        display: inline-block;
+        padding: 12px 25px;
+        background: #12a04d;
+        color: white;
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: bold;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        transition: 0.3s;
+    }
+
+    .btn:hover{
+        background: #0b7a44;
+        transform: scale(1.05);
+    }
+
+    /* Content Box */
+    .section{
+        width: 85%;
+        max-width: 900px;
+        margin: 30px auto;
+        background: white;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        border-left: 10px solid #0b7a44;
+    }
+
+    .section h3{
+        color: #0b7a44;
+        margin-bottom: 10px;
+        font-size: 26px;
+    }
+
+    ul{
+        margin: 10px 0 0 20px;
+    }
+
+    ul li{
+        margin-bottom: 8px;
+        font-size: 17px;
+    }
+
+    /* Form */
+    form{
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 10px;
+    }
+
+    input, select{
+        padding: 12px;
+        border-radius: 8px;
+        border: 1px solid #aaa;
+        font-size: 16px;
+    }
+
+    form button{
+        padding: 12px;
+        background: #12a04d;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    form button:hover{
+        background: #0b7a44;
+        transform: scale(1.05);
+    }
+
+    /* Footer */
+    footer{
+        margin-top: 30px;
+        text-align: center;
+        background: #0b7a44;
+        color: white;
+        padding: 20px;
+        font-size: 16px;
+        box-shadow: 0 -3px 10px rgba(0,0,0,0.3);
+    }
+
+</style>
+</head>
+<body>
+
+<header>
+    ORGAN DONATION AWARENESS
+</header>
+
+<!-- Hero Section -->
+<div class="hero">
+    <img src="https://cdn-icons-png.flaticon.com/512/2966/2966327.png" alt="Organ Donation">
+    <h2>Donate Organs, Give Life 💚</h2>
+    <p>Your decision can save up to 8 lives and heal many more.</p>
+    <a class="btn" href="#donate">Become a Donor</a>
+</div>
+
+<!-- About Section -->
+<div class="section">
+    <h3>Why Organ Donation?</h3>
+    <p>Organ donation is one of the greatest acts of humanity. It helps patients who need:</p>
+    <ul>
+        <li>Heart transplant</li>
+        <li>Liver transplant</li>
+        <li>Kidney transplant</li>
+        <li>Lung transplant</li>
+        <li>Pancreas transplant</li>
+        <li>Cornea transplant (eye donation)</li>
+    </ul>
+</div>
+
+<!-- Eligibility Section -->
+<div class="section">
+    <h3>Who Can Donate?</h3>
+    <ul>
+        <li>Anyone above 18 years can register as an organ donor</li>
+        <li>People of any age can donate organs after death</li>
+        <li>No major medical issues at the time of donation</li>
+        <li>Organs are evaluated by doctors before transplant</li>
+    </ul>
+</div>
+
+<!-- Donor Form Section -->
+<div class="section" id="donate">
+    <h3>Organ Donor Registration Form</h3>
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="text" placeholder="Phone Number" required>
+
+        <select required>
+            <option value="">Select Organ You Want to Donate</option>
+            <option>Heart</option>
+            <option>Kidneys</option>
+            <option>Liver</option>
+            <option>Lungs</option>
+            <option>Pancreas</option>
+            <option>Corneas (Eyes)</option>
+            <option>Any Organ Needed</option>
+        </select>
+
+        <button type="submit">Submit Registration</button>
+    </form>
+</div>
+
+<footer>
+    Contact: organdonorhelp@gmail.com | +91 98765 43210 <br>
+    © 2025 Organ Donation Awareness Project
+</footer>
+
+</body>
+</html>
